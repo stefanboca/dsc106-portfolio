@@ -1,5 +1,8 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
 
+let xScale;
+let yScale;
+
 async function loadData() {
   return d3.csv("loc.csv", (row) => ({
     ...row,
@@ -72,6 +75,55 @@ function updateTooltipPosition(event) {
   tooltip.style.top = `${event.clientY}px`;
 }
 
+function isCommitSelected(selection, commit) {
+  if (!selection) return false;
+  const [[x0, y0], [x1, y1]] = selection;
+  const x = xScale(commit.datetime);
+  const y = yScale(commit.hourFrac);
+  return x >= x0 && x <= x1 && y >= y0 && y <= y1;
+}
+
+function renderSelectionCount(selection) {
+  const selectedCommits = selection
+    ? commits.filter((commit) => isCommitSelected(selection, commit))
+    : [];
+  document.getElementById("selection-count").textContent =
+    `${selectedCommits.length || "No"} commits selected`;
+  return selectedCommits;
+}
+
+function renderLanguageBreakdown(selection) {
+  const selectedCommits = selection
+    ? commits.filter((commit) => isCommitSelected(selection, commit))
+    : [];
+  const container = document.getElementById("language-breakdown");
+  container.innerHTML = "";
+  if (selectedCommits.length === 0) return;
+
+  const lines = selectedCommits.flatMap((commit) => commit.lines);
+  const breakdown = d3.rollup(lines, (group) => group.length, (d) => d.type);
+  for (const [language, count] of breakdown) {
+    const formatted = d3.format(".1~%")(count / lines.length);
+    d3.select(container).append("dt").text(language);
+    d3.select(container).append("dd").text(`${count} lines (${formatted})`);
+  }
+}
+
+function brushed(event) {
+  const selection = event.selection;
+  d3.selectAll("#chart circle").classed("selected", (commit) =>
+    isCommitSelected(selection, commit),
+  );
+  renderSelectionCount(selection);
+  renderLanguageBreakdown(selection);
+}
+
+function createBrushSelector(svg) {
+  svg.call(d3.brush().on("start brush end", brushed));
+  svg.selectAll(".overlay ~ *").raise();
+  svg.select(".dots").raise();
+}
+
 function renderScatterPlot(data, commits) {
   const width = 1000;
   const height = 600;
@@ -91,12 +143,12 @@ function renderScatterPlot(data, commits) {
     .attr("viewBox", `0 0 ${width} ${height}`)
     .style("overflow", "visible");
 
-  const xScale = d3
+  xScale = d3
     .scaleTime()
     .domain(d3.extent(commits, (d) => d.datetime))
     .range([usableArea.left, usableArea.right])
     .nice();
-  const yScale = d3
+  yScale = d3
     .scaleLinear()
     .domain([0, 24])
     .range([usableArea.bottom, usableArea.top]);
@@ -144,6 +196,8 @@ function renderScatterPlot(data, commits) {
       d3.select(event.currentTarget).style("fill-opacity", 0.7);
       updateTooltipVisibility(false);
     });
+
+  createBrushSelector(svg);
 }
 
 const data = await loadData();

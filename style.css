@@ -251,6 +251,10 @@ dl.stats {
   &:hover {
     transform: scale(1.5);
   }
+
+  &.selected {
+    fill: #ff6b6b;
+  }
 }
 
 dl.info {
