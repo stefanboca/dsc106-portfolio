@@ -213,3 +213,22 @@ form {
     font-weight: 300;
   }
 }
+
+dl.stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.25em 1em;
+
+  dt {
+    grid-row: 1;
+    text-transform: uppercase;
+    opacity: 0.7;
+  }
+
+  dd {
+    grid-row: 2;
+    margin: 0;
+    font-size: 2em;
+    font-weight: 300;
+  }
+}
