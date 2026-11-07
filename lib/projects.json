@@ -1,62 +1,74 @@
 [
   {
-    "title": "Lorem ipsum dolor sit.",
+    "title": "Galaxies",
+    "year": 2026,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciuntdolor deserunt sequi beatae quos, assumenda, quas necessitatibus id,iusto quod aperiam ad numquam quia! Nemo quibusdam tempore modiaperiam accusamus."
+    "description": "Building an implementation of the Galaxies puzzle game, also known as Tentai Show, in Rust using Bevy. Started in late October 2026; ongoing."
   },
   {
-    "title": "Eius doloremque vel distinctio.",
+    "title": "Sprouts",
+    "year": 2026,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Laudantium nesciunt sapiente doloremque doloribus eaque ab consequaturnihil voluptate itaque voluptas beatae magnam molestias repellatvoluptatibus vero, unde, omnis corporis. Neque, enim nostrum. Quasiunde necessitatibus rem adipisci ducimus."
+    "description": "Writing a Sprouts solver in Rust with the goal of breaking the record for the number of starting dots checked in the Sprouts conjecture. Started in October 2026; ongoing."
   },
   {
-    "title": "Laboriosam reprehenderit odio maxime?",
+    "title": "Computer Vision Experiments",
+    "year": 2026,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Quidem expedita, natus eveniet ipsam laborum tempore. Velit ametexercitationem beatae veritatis nostrum, debitis quo laudantium doloreest sunt quas hic dignissimos culpa perferendis eum veniam doloribusvoluptatum, perspiciatis ad?"
+    "description": "Developing depth prediction and synthesis models that account for missing depth-camera measurements. Training instance segmentation and OCR heads on frozen DINOv3 features, and fine-tuning RF-DETR for object detection and segmentation."
   },
   {
-    "title": "Maxime, quae dolore. Doloribus.",
+    "title": "burn-ppocr",
+    "year": 2026,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Aut fugit aperiam laudantium magnam inventore. Dignissimos saepe harumvoluptatum esse ipsa officiis repudiandae, quaerat aliquid cumque oditalias libero similique, reprehenderit maxime impedit distinctiodolorum nam possimus ab aspernatur?"
+    "description": "Developed a Rust crate for PP-OCRv6 text detection and recognition using the Burn deep learning framework."
   },
   {
-    "title": "Sequi repellat illum quaerat?",
+    "title": "Interactive Image Segmentation for CVAT",
+    "year": 2026,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Vero tempora nam ipsum reprehenderit architecto voluptate odit eiusillo dolorum dolor provident veniam corrupti sed non, nostrum vitaeeos in. Enim libero omnis expedita eaque maiores? Adipisci, doloratque!"
+    "description": "Built SAM 2 and SAM 3 integrations for CVAT to support interactive, model-assisted image annotation."
   },
   {
-    "title": "Odio facere dolor commodi!",
+    "title": "Self-Hosted Zotero",
+    "year": 2026,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Optio quidem possimus sapiente harum soluta hic, quibusdam culpaaliquid temporibus quam sunt facere quae ad asperiores minus errordolor animi id perferendis? Dignissimos velit eos, cumque earum quamiure!"
+    "description": "Developed NixOS packages and service modules for self-hosting Zotero, along with a Rust web portal for account and group management."
   },
   {
-    "title": "Autem iste voluptate sunt!",
+    "title": "Self-Hosted Zed Collaboration",
+    "year": 2026,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Neque, fugit provident quod labore praesentium similique quisquamlibero, expedita ut ipsum quaerat est illum consequatur corruptialiquid nemo possimus dolorem suscipit ducimus vel fuga quasi saepe eased! Quia."
+    "description": "Developed NixOS packages and service modules for self-hosting Zed collaboration, and built a Rust web portal providing single sign-on."
   },
   {
-    "title": "Perspiciatis dolorem ab nobis!",
+    "title": "CVAT on NixOS",
+    "year": 2026,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Debitis ipsam inventore non deserunt veritatis error facilis explicaborecusandae, quae distinctio eaque ipsum ut assumenda exercitationemeveniet velit fugiat beatae ad cumque corrupti enim voluptate, atiure. Perferendis, pariatur?"
+    "description": "Developed packages and service modules for deploying CVAT, a computer vision annotation tool, on NixOS."
   },
   {
-    "title": "Quaerat repellat inventore error!",
+    "title": "Firecrawl on NixOS",
+    "year": 2026,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Nemo quia aliquam cum, veritatis itaque doloribus quos deserunt id etporro illum? Enim voluptatibus quisquam ea neque eos! Veniam, facilisbeatae. Eos, quisquam ab doloremque neque blanditiis ea ratione."
+    "description": "Developed NixOS packages and service modules for self-hosting Firecrawl."
   },
   {
-    "title": "Dignissimos minus fuga incidunt.",
+    "title": "Frizbee",
+    "year": 2025,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Sapiente voluptates consectetur, autem praesentium beatae aliquiddolor facilis reprehenderit suscipit vel, perferendis cum iure aliaslibero provident totam qui debitis omnis odio dolorum commodi ducimusipsam? Ullam, similique itaque?"
+    "description": "Contributing to Frizbee since 2025. Optimized Smith–Waterman fuzzy string matching with SIMD, implemented radix sorting of match results, and added a scalar reference implementation and performance benchmarks."
   },
   {
-    "title": "Molestias expedita iure beatae.",
+    "title": "blink.cmp and blink.pairs",
+    "year": 2024,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Et eveniet explicabo maxime, cumque dolor autem laboriosam doloremoptio pariatur? Dolores quidem voluptate qui! Accusantium doloribusnecessitatibus corporis odio eaque incidunt. Modi omnis aspernaturfuga optio non ut distinctio?"
+    "description": "Co-maintaining and developing blink Neovim plugins since 2024. Reworked the Rust parser for bracket matching and highlighting in blink.pairs, and implemented syntax-aware rules for inserting matching brackets and quotes using Tree-sitter."
   },
   {
-    "title": "Optio dignissimos molestiae sit.",
+    "title": "blink.compat",
+    "year": 2024,
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Optio ea laudantium necessitatibus deleniti quaerat, quasi nesciuntnostrum quo esse ipsum ducimus libero obcaecati? Tempora officiisdistinctio libero amet veniam pariatur, minus assumenda tempore enimvoluptatum facilis, molestiae vel?"
+    "description": "Primary developer of blink.compat, enabling existing Neovim completion extensions to work with blink.cmp as part of my work on the blink plugins."
   }
 ]
