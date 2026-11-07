@@ -1,2 +1,10 @@
 exclude:
+  # keep-sorted start
+  - .gitignore
+  - Justfile
   - bs-config.js
+  - flake.lock
+  - flake.nix
+  - package.json
+  - pnpm-lock.yaml
+  # keep-sorted end
