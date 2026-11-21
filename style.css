@@ -233,6 +233,55 @@ dl.stats {
   }
 }
 
+.commit-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+
+  input {
+    flex: 1;
+    min-width: 8rem;
+  }
+}
+
+#scrolly-1 {
+  position: relative;
+  display: flex;
+  gap: 1rem;
+
+  > * {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+#scatter-story {
+  position: relative;
+
+  .step {
+    display: flow-root;
+    padding-bottom: 2rem;
+  }
+}
+
+#scatter-plot {
+  position: sticky;
+  top: 0;
+  left: 0;
+  bottom: auto;
+  height: 50vh;
+}
+
+#chart svg {
+  display: block;
+  width: 100%;
+}
+
+#language-breakdown {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 #chart .gridlines {
   .domain {
     display: none;
@@ -254,6 +303,51 @@ dl.stats {
 
   &.selected {
     fill: #ff6b6b;
+  }
+
+  @starting-style {
+    r: 0;
+  }
+}
+
+#files {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  gap: 0.75rem 1rem;
+
+  > div {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: subgrid;
+  }
+
+  dt {
+    grid-column: 1;
+    overflow-wrap: anywhere;
+  }
+
+  small {
+    display: block;
+    opacity: 0.7;
+  }
+
+  dd {
+    grid-column: 2;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    align-content: start;
+    gap: 0.15em;
+    padding-top: 0.6em;
+    margin: 0;
+  }
+
+  .loc {
+    display: flex;
+    width: 0.5em;
+    aspect-ratio: 1;
+    background: var(--color);
+    border-radius: 50%;
   }
 }
 

@@ -7,20 +7,30 @@
 
     <link rel="stylesheet" href="../style.css" />
     <script type="module" src="../global.js"></script>
-    <script type="module" src="./main.js"></script>
+    <script type="module" src="./meta.js"></script>
   </head>
   <body>
     <main class="meta">
       <h1>Meta</h1>
+      <label class="commit-filter">
+        Show commits until
+        <input type="range" id="commit-progress" min="0" max="100" value="100" />
+        <time id="commit-time"></time>
+      </label>
       <section>
         <h2>Summary</h2>
         <div id="stats"></div>
       </section>
       <section>
         <h2>Commits by time of day</h2>
-        <div id="chart"></div>
-        <p id="selection-count">No commits selected</p>
-        <dl id="language-breakdown" class="stats"></dl>
+        <div id="scrolly-1">
+          <div id="scatter-story"></div>
+          <div id="scatter-plot">
+            <div id="chart"></div>
+            <p id="selection-count">No commits selected</p>
+            <dl id="language-breakdown" class="stats"></dl>
+          </div>
+        </div>
       </section>
       <dl id="commit-tooltip" class="info tooltip" hidden>
         <dt>Commit</dt>
@@ -30,7 +40,7 @@
         <dd id="commit-date"></dd>
 
         <dt>Time</dt>
-        <dd id="commit-time"></dd>
+        <dd id="commit-tooltip-time"></dd>
 
         <dt>Author</dt>
         <dd id="commit-author"></dd>
@@ -38,6 +48,7 @@
         <dt>Lines edited</dt>
         <dd id="commit-lines"></dd>
       </dl>
+      <dl id="files"></dl>
     </main>
   </body>
 </html>
